@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Põhikonstrukstsioonid_Ckeel/1.0.0": {
+        "runtime": {
+          "Põhikonstrukstsioonid_Ckeel.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Põhikonstrukstsioonid_Ckeel/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

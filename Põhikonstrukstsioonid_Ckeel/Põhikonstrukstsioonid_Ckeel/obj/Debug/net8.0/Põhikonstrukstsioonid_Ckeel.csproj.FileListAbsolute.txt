@@ -1,0 +1,14 @@
+C:\Users\opilane\source\repos\Põhikonstrukstsioonid_Ckeel\Põhikonstrukstsioonid_Ckeel\bin\Debug\net8.0\Põhikonstrukstsioonid_Ckeel.exe
+C:\Users\opilane\source\repos\Põhikonstrukstsioonid_Ckeel\Põhikonstrukstsioonid_Ckeel\bin\Debug\net8.0\Põhikonstrukstsioonid_Ckeel.deps.json
+C:\Users\opilane\source\repos\Põhikonstrukstsioonid_Ckeel\Põhikonstrukstsioonid_Ckeel\bin\Debug\net8.0\Põhikonstrukstsioonid_Ckeel.runtimeconfig.json
+C:\Users\opilane\source\repos\Põhikonstrukstsioonid_Ckeel\Põhikonstrukstsioonid_Ckeel\bin\Debug\net8.0\Põhikonstrukstsioonid_Ckeel.dll
+C:\Users\opilane\source\repos\Põhikonstrukstsioonid_Ckeel\Põhikonstrukstsioonid_Ckeel\bin\Debug\net8.0\Põhikonstrukstsioonid_Ckeel.pdb
+C:\Users\opilane\source\repos\Põhikonstrukstsioonid_Ckeel\Põhikonstrukstsioonid_Ckeel\obj\Debug\net8.0\Põhikonstrukstsioonid_Ckeel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\opilane\source\repos\Põhikonstrukstsioonid_Ckeel\Põhikonstrukstsioonid_Ckeel\obj\Debug\net8.0\Põhikonstrukstsioonid_Ckeel.AssemblyInfoInputs.cache
+C:\Users\opilane\source\repos\Põhikonstrukstsioonid_Ckeel\Põhikonstrukstsioonid_Ckeel\obj\Debug\net8.0\Põhikonstrukstsioonid_Ckeel.AssemblyInfo.cs
+C:\Users\opilane\source\repos\Põhikonstrukstsioonid_Ckeel\Põhikonstrukstsioonid_Ckeel\obj\Debug\net8.0\Põhikonstrukstsioonid_Ckeel.csproj.CoreCompileInputs.cache
+C:\Users\opilane\source\repos\Põhikonstrukstsioonid_Ckeel\Põhikonstrukstsioonid_Ckeel\obj\Debug\net8.0\Põhikonstrukstsioonid_Ckeel.dll
+C:\Users\opilane\source\repos\Põhikonstrukstsioonid_Ckeel\Põhikonstrukstsioonid_Ckeel\obj\Debug\net8.0\refint\Põhikonstrukstsioonid_Ckeel.dll
+C:\Users\opilane\source\repos\Põhikonstrukstsioonid_Ckeel\Põhikonstrukstsioonid_Ckeel\obj\Debug\net8.0\Põhikonstrukstsioonid_Ckeel.pdb
+C:\Users\opilane\source\repos\Põhikonstrukstsioonid_Ckeel\Põhikonstrukstsioonid_Ckeel\obj\Debug\net8.0\Põhikonstrukstsioonid_Ckeel.genruntimeconfig.cache
+C:\Users\opilane\source\repos\Põhikonstrukstsioonid_Ckeel\Põhikonstrukstsioonid_Ckeel\obj\Debug\net8.0\ref\Põhikonstrukstsioonid_Ckeel.dll
